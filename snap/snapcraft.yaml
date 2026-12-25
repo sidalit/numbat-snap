@@ -5,22 +5,22 @@ title: Numbat
 icon: snap/gui/numbat.png
 summary: Scientific calculator with physical units and dimensional analysis
 description: |
-  Numbat is a calculator and programming language for scientific
-  computations. It knows physical units, converts between them and checks
-  that dimensions match. Run it without arguments for an interactive session.
+  Numbat is a calculator and programming language for scientific computations.
+  It knows physical units, converts between them and checks that dimensions
+  match.
 
-  **Examples**
+  **Getting started**
 
+  Start an interactive session, evaluate an expression or run a script:
+
+     numbat
      numbat -e "8 km / (1 h + 25 min) -> mph"
      numbat -e "100 EUR -> USD"
      numbat ./my-script.nbt
 
-  **File access**
+  **Access**
 
-  Numbat can run scripts in your home directory. To also use USB drives and
-  other removable media (/media, /mnt), run:
-
-     sudo snap connect numbat:removable-media
+  Numbat can run scripts in your home directory.
 license: MIT OR Apache-2.0
 grade: stable
 confinement: strict
